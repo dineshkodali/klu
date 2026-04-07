@@ -51,20 +51,19 @@
   }
 }
 
-/* Scrollbar Utility */
+/* Scrollbar Utility - Standard CSS preferred over @apply for scrollbars */
 ::-webkit-scrollbar {
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  @apply bg-transparent;
+  background: transparent;
 }
 ::-webkit-scrollbar-thumb {
-  @apply bg-slate-200 rounded-full hover:bg-slate-300 transition-colors;
+  background: #e2e8f0; /* slate-200 */
+  border-radius: 9999px;
 }
-
-/* Global Transitions */
-* {
-  @apply transition-colors duration-150;
+::-webkit-scrollbar-thumb:hover {
+  background: #cbd5e1; /* slate-300 */
 }
 
 /* Utility to remove all 3D shadows and gradients */
@@ -73,7 +72,7 @@
 }
 
 .flat-icon {
-    @apply bg-transparent !important;
+    background: transparent !important;
     box-shadow: none !important;
     filter: none !important;
 }
